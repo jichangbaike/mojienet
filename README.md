@@ -78,10 +78,10 @@
 
 魔戒在媒体访问方面表现较好，可用于多地区内容访问：
 
-- Netflix：部分地区可解锁
+- Netflix：新加坡节点可解锁
 - YouTube：可正常访问
-- Disney+：部分节点可用
-- OpenAI / ChatGPT：存在支持节点
+- Disney+：美国节点可用
+- OpenAI / ChatGPT：日本和新加坡节点可用
 - Bilibili 港澳台内容：部分线路可用
 
 > ⚠️ 具体表现因时间与节点负载不同而波动，可切换线路解决。
